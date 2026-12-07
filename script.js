@@ -194,6 +194,15 @@ function renderThumbnail(thumbnail, gradientId) {
   return renderer ? renderer(gradientId, thumbnail.colors) : '';
 }
 
+// 'YYYY-MM-DD' -> e.g. '15 พ.ย. 2026' (Thai short month, Gregorian year).
+// Built from local date parts so the day never shifts with the time zone.
+function formatPublishDate(isoDate) {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString('th-TH-u-ca-gregory', {
+    day: 'numeric', month: 'short', year: 'numeric'
+  });
+}
+
 function articleCardHTML(article) {
   // Gradient ids must be unique wherever the card ends up in the DOM;
   // the article's own id is already unique across ARTICLES.
@@ -212,6 +221,9 @@ function articleCardHTML(article) {
           <span class="article-author">${article.author}</span>
           <span class="dot" aria-hidden="true">•</span>
           <span class="article-readtime">${article.readTime}</span>
+          ${article.publishDate ? `
+          <span class="dot" aria-hidden="true">•</span>
+          <time class="article-date" datetime="${article.publishDate}">${formatPublishDate(article.publishDate)}</time>` : ''}
         </div>
       </div>
     </article>`;

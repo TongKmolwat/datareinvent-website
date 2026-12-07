@@ -604,6 +604,7 @@ img.article-thumb {
 
 .article-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
   font-size: 0.82rem;
@@ -740,6 +741,7 @@ img.article-thumb {
 
 .article-byline {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.9rem;
   padding: 1.5rem 0;
