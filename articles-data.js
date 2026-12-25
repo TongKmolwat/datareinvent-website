@@ -22,6 +22,17 @@
 
 const ARTICLES = [
   {
+    id: 'records-power-query',
+    href: 'ทำความรู้จัก-records-ใน-power-query.html',
+    category: 'Excel',
+    title: 'ทำความรู้จัก Records ใน Power Query',
+    description: 'วันนี้เราจะมาคุยกันเรื่อง Record ใน Power Query กันครับ',
+    author: 'Reinvent Data',
+    readTime: 'อ่าน 8 นาที',
+    publishDate: '2026-12-25',
+    thumbnail: { type: 'image', src: 'Working with Records.png', alt: 'ทำความรู้จัก Records ใน Power Query' }
+  },
+  {
     id: 'create-skill-md',
     href: 'สร้าง-skill-md.html',
     category: 'AI',
