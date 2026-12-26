@@ -22,6 +22,17 @@
 
 const ARTICLES = [
   {
+    id: 'org-chart-python-in-excel',
+    href: 'สร้างผังองค์กรด้วย-python-in-excel.html',
+    category: 'Excel',
+    title: 'สร้างผังองค์กรด้วย Python in Excel',
+    description: 'วันนี้เราจะมาสร้างผังองค์กรจากตารางพนักงานด้วย Python in Excel กันครับ',
+    author: 'Reinvent Data',
+    readTime: 'อ่าน 10 นาที',
+    publishDate: '2026-12-26',
+    thumbnail: { type: 'image', src: 'Org Chart with Python.png', alt: 'สร้างผังองค์กรด้วย Python in Excel' }
+  },
+  {
     id: 'records-power-query',
     href: 'ทำความรู้จัก-records-ใน-power-query.html',
     category: 'Excel',

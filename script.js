@@ -218,7 +218,7 @@ function articleCardHTML(article) {
         <h3><a href="${article.href}">${article.title}</a></h3>
         <p class="article-desc">${article.description}</p>
         <div class="article-meta">
-          <span class="article-author">${article.author}</span>
+          <span class="article-author"><img class="author-avatar-sm" src="Data Reinvent Logo.png" alt="" aria-hidden="true" />${article.author}</span>
           <span class="dot" aria-hidden="true">•</span>
           <span class="article-readtime">${article.readTime}</span>
           ${article.publishDate ? `
