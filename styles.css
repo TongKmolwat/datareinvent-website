@@ -611,6 +611,22 @@ img.article-thumb {
   color: var(--color-text-muted);
 }
 
+.article-meta .article-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.article-meta .author-avatar-sm {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
 .article-meta .dot {
   opacity: 0.6;
 }
@@ -755,13 +771,10 @@ img.article-thumb {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: var(--gradient-brand);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 0.85rem;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  object-fit: cover;
+  display: block;
   flex-shrink: 0;
 }
 
